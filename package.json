@@ -1,0 +1,13 @@
+{
+  "name": "pkbm-al-ishlah-web-v2",
+  "version": "1.0.0",
+  "description": "Static website for PKBM Al Ishlah with a simple Node.js server for local hosting.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT"
+}
